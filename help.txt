@@ -1,0 +1,7 @@
+    (OECD data: package njava.oecd, free, no key, needs internet the first time)
+    OECD.indicators()                                       the ready-made indicators
+    Table t = OECD.get("USA GBR", "inflation unemployment", "M", "2000", "today")    "M", "Q" or "A"
+    OECD.plot(t, "inflation")   OECD.country(t, "GBR")   OECD.wide(t, "inflation")   OECD.complete(t)
+    OECD.search("house prices")   OECD.info("DF_HOUSE_PRICES")   OECD.codes("DF_HOUSE_PRICES", "MEASURE")
+    Table h = OECD.query("DF_HOUSE_PRICES", "REF_AREA=USA+GBR FREQ=Q MEASURE=RHP", "2000", "")   any dataset
+    OECD.url("https://sdmx.oecd.org/public/rest/data/...")   an address copied from the OECD Data Explorer

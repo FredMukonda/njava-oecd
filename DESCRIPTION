@@ -1,0 +1,9 @@
+Package: oecd
+Version: 1.0.0
+Title: OECD data: ready-made indicators and any OECD Data Explorer dataset
+Description: Reads the OECD Data Explorer (sdmx.oecd.org, free, no key) into tables. Ready-made indicators by name (inflation, GDP growth, unemployment, interest rates, house prices and more) for OECD members and partner countries, and a search and query for every other OECD dataset.
+Author: NJava project
+NJava: >= 2.0.0
+Depends: 
+Main: njava.oecd.OECD
+URL: https://github.com/FredMukonda/njava-oecd
